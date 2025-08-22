@@ -1,0 +1,360 @@
+
+        body {
+            background: #fafafa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .scene {
+            perspective: 1000px;
+        }
+        .casseTete {
+            position: relative;
+            width: 210px;
+            height: 210px;
+            transform-style: preserve-3d;
+            transform: rotateX(30deg) rotateY(60deg) rotateZ(0deg);
+            animation: rotation 60s linear 0s 1 normal forwards;
+            
+        }
+
+
+      /*   @keyframes rotation {
+        
+            0%{
+                transform: rotateX(90deg) rotateY(0deg) rotateZ(0deg);
+            }
+            25%{
+                transform: rotateX(0deg) rotateY(90deg) rotateZ(0deg);
+            }
+            50%{
+                transform: rotateX(0deg) rotateY(0deg) rotateZ(90deg);
+            }
+            75%{
+                transform: rotateX(0deg) rotateY(90deg) rotateZ(0deg);
+            }
+            100%{
+                transform: rotateX(90deg) rotateY(0deg) rotateZ(0deg);
+            }
+        } */
+        .small-cube {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            transform-style: preserve-3d;
+           
+        }
+
+        .cube1{
+             animation: cube1 1s linear 0s 1 normal forwards;
+        }
+        .cube2{
+             animation: cube2 1s linear 0s 1 normal forwards;
+        }
+        .cube3{
+             animation: cube3 1s linear 0s 1 normal forwards;
+        }
+        .cube4{
+             animation: cube4 1s linear 0s 1 normal forwards;
+        }
+        .cube5{
+             animation: cube5 1s linear 0s 1 normal forwards;
+        }
+        .cube6{
+             animation: cube6 1s linear 0s 1 normal forwards;
+        }
+        .cube7{
+             animation: cube7 1s linear 0s 1 normal forwards;
+        }
+        .cube8{
+             animation: cube8 1s linear 0s 1 normal forwards;
+        }
+        .cube9{
+             animation: cube9 1s linear 0s 1 normal forwards;
+        }
+        .cube10{
+             animation: cube10 1s linear 0s 1 normal forwards;
+        }
+        .cube11{
+             animation: cube11 1s linear 0s 1 normal forwards;
+        }
+        .cube12{
+             animation: cube12 1s linear 0s 1 normal forwards;
+        }
+        .cube13{
+             animation: cube13 1s linear 0s 1 normal forwards;
+        }
+        .cube14{
+             animation: cube14 1s linear 0s 1 normal forwards;
+        }
+        .cube15{
+             animation: cube15 1s linear 0s 1 normal forwards;
+        }
+        .cube16{
+             animation: cube16 1s linear 0s 1 normal forwards;
+        }
+        .cube17{
+             animation: cube17 1s linear 0s 1 normal forwards;
+        }
+        .cube18{
+             animation: cube18 1s linear 0s 1 normal forwards;
+        }
+        .cube19{
+             animation: cube19 1s linear 0s 1 normal forwards;
+        }
+        .cube20{
+             animation: cube20 1s linear 0s 1 normal forwards;
+        }
+        .cube21{
+             animation: cube21 1s linear 0s 1 normal forwards;
+        }
+        .cube22{
+             animation: cube22 1s linear 0s 1 normal forwards;
+        }
+        .cube23{
+             animation: cube23 1s linear 0s 1 normal forwards;
+        }
+        .cube24{
+             animation: cube24 1s linear 0s 1 normal forwards;
+        }
+        .cube25{
+             animation: cube25 1s linear 0s 1 normal forwards;
+        }
+         .cube26{
+             animation: cube26 1s linear 0s 1 normal forwards;
+        }
+        .cube27{
+             animation: cube27 1s linear 0s 1 normal forwards;
+        }
+
+
+        /* .cube1_b{
+             animation: cube1_b 1s linear 0s 1 normal forwards;
+        }
+        .cube2_b{
+             animation: cube2_b 1s linear 0s 1 normal forwards;
+        }
+        .cube3_b{
+             animation: cube3_b 1s linear 0s 1 normal forwards;
+        }
+        .cube4_b{
+             animation: cube4_b 1s linear 0s 1 normal forwards;
+        }
+        .cube5_b{
+             animation: cube5_b 1s linear 0s 1 normal forwards;
+        }
+        .cube6_b{
+             animation: cube6_b 1s linear 0s 1 normal forwards;
+        }
+        .cube7_b{
+             animation: cube7_b 1s linear 0s 1 normal forwards;
+        }
+        .cube8_b{
+             animation: cube8_b 1s linear 0s 1 normal forwards;
+        }
+        .cube9_b{
+             animation: cube9_b 1s linear 0s 1 normal forwards;
+        }
+        .cube10_b{
+             animation: cube10_b 1s linear 0s 1 normal forwards;
+        }
+        .cube11_b{
+             animation: cube11_b 1s linear 0s 1 normal forwards;
+        }
+        .cube12_b{
+             animation: cube12_b 1s linear 0s 1 normal forwards;
+        }
+        .cube13_b{
+             animation: cube13_b 1s linear 0s 1 normal forwards;
+        }
+        .cube14_b{
+             animation: cube14_b 1s linear 0s 1 normal forwards;
+        }
+        .cube15_b{
+             animation: cube15_b 1s linear 0s 1 normal forwards;
+        }
+        .cube16_b{
+             animation: cube16_b 1s linear 0s 1 normal forwards;
+        }
+        .cube17_b{
+             animation: cube17_b 1s linear 0s 1 normal forwards;
+        }
+        .cube18_b{
+             animation: cube18_b 1s linear 0s 1 normal forwards;
+        }
+        .cube19_b{
+             animation: cube19_b 1s linear 0s 1 normal forwards;
+        }
+        .cube20_b{
+             animation: cube20_b 1s linear 0s 1 normal forwards;
+        }
+        .cube21_b{
+             animation: cube21_b 1s linear 0s 1 normal forwards;
+        }
+        .cube22_b{
+             animation: cube22_b 1s linear 0s 1 normal forwards;
+        }
+        .cube23_b{
+             animation: cube23_b 1s linear 0s 1 normal forwards;
+        }
+        .cube24_b{
+             animation: cube24_b 1s linear 0s 1 normal forwards;
+        }
+        .cube25_b{
+             animation: cube25_b 1s linear 0s 1 normal forwards;
+        }
+         .cube26_b{
+             animation: cube26_b 1s linear 0s 1 normal forwards;
+        }
+        .cube27_b{
+             animation: cube27_b 1s linear 0s 1 normal forwards;
+        } */
+
+        
+
+/*         @keyframes cube1 {
+            0% {
+                transform: translateX(-60px) translateY(-60px) translateZ(-60px);
+            }
+            100% {
+               
+                transform: translateX(-60px) translateY(60px) translateZ(-60px) rotateX(90deg);
+            }
+        }
+        @keyframes cube2 {
+            0% {
+               transform: translateX(-60px) translateY(-60px) translateZ(0px);
+            }
+            100% {
+                transform: translateX(-60px) translateY(-60px) translateZ(0px) rotateX(90deg);
+            }
+        }
+        @keyframes cube3 {
+            0% {
+                transform: translateX(-60px) translateY(-60px) translateZ(60px);
+            }
+            100% {
+                transform: translateX(-60px) translateY(-60px) translateZ(60px) rotateX(90deg);
+            }
+        }
+         @keyframes cube4 {
+            0% {
+                transform: translateX(-60px) translateY(0px) translateZ(-60px);
+            }
+            100% {
+                transform:  translateX(-60px) translateY(60px) translateZ(-60px) rotateX(90deg);
+            }
+        }
+        @keyframes cube5 {
+            0% {
+               transform: translateX(-60px) translateY(0px) translateZ(0px);
+            }
+            100% {
+                transform: translateX(-60px) translateY(60px) translateZ(0px) rotateX(90deg);
+            }
+        }
+        @keyframes cube6 {
+            0% {
+                transform: translateX(-60px) translateY(0px) translateZ(60px);
+            }
+            100% {
+                transform: translateX(-60px) translateY(0px) translateZ(60px) rotateX(90deg);
+            }
+        }
+        @keyframes cube7 {
+            0% {
+                transform: translateX(-60px) translateY(60px) translateZ(-60px);
+            }
+            100% {
+                transform: translateX(-60px) translateY(60px) translateZ(-60px) rotateX(90deg);
+            }
+        }
+        @keyframes cube8 {
+            0% {
+                transform: translateX(-60px) translateY(60px) translateZ(0px);
+            }
+            100% {
+                transform: translateX(-60px) translateY(60px) translateZ(0px) rotateX(90deg);
+            }
+        }
+        @keyframes cube9 {
+            0% {
+                transform: translateX(-60px) translateY(60px) translateZ(60px);
+            }
+            100% {
+                transform: translateX(-60px) translateY(60px) translateZ(60px) rotateX(90deg);
+            }
+        }
+ */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        .face {
+            position: absolute;
+            width: 60px;
+            height: 60px;
+            background: #eee;
+            border: 2px outset #333;
+            box-sizing: border-box;
+        }
+        /* Face colors */
+        .front  { background: linear-gradient(135deg, #c0392b 60%, #ff6f61 100%);  }
+        .back   { background: linear-gradient(135deg, #f1c40f 60%, #fffbe6 100%);  }
+        .right  { background: linear-gradient(135deg, #27ae60 60%, #a8e063 100%);  }
+        .left   { background: linear-gradient(135deg, #2980b9 60%, #74b9ff 100%);  }
+        .top    { background: linear-gradient(135deg, #f5f6fa 60%, #dcdde1 100%);  }
+        .bottom { background: linear-gradient(135deg, #8e44ad 60%, #d6b3ff 100%);  }
+        .face {
+            border-radius: 5px;
+            border: 2px outset #222;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+        }
+        .small-cube {
+            /* box-shadow: 0 4px 16px rgba(0,0,0,0.12); */
+        }
